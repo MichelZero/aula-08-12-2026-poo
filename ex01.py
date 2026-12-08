@@ -2,6 +2,13 @@
 # data: 08/12/2026
 
 
+# Exercício 1 - Figuras geométricas
+#
+# Crie uma classe base Figura com o método calcular_area().
+# Implemente nas classes Quadrado, Retangulo e Circulo.
+# Armazene diferentes figuras em uma lista e calcule a área de todas.
+
+
 
 class Figura:
   def calcular_area(self):

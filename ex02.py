@@ -1,6 +1,14 @@
 # autor: Michel
 # data: 08/12/2026
 
+# Exercício 2 - Sistema de pagamento
+#
+# Crie uma classe base Pagamento com o método processar(valor).
+# Implemente as classes Cartao, Pix e Dinheiro.
+# Armazene os tipos de pagamento em uma lista e processe o pagamento de
+# diferentes valores usando polimorfismo.
+
+
 class Pagamento:
   def processar(self, valor):
     print("Processando pagamento!")
